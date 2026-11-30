@@ -1,0 +1,7 @@
+    FAIL testshub.cpp:317  l.hist.dup=1 vs (uint64_t)0=0
+    FAIL testshub.cpp:320  l.hist.terminated=1 vs (uint64_t)0=0
+[FAIL] HUB_09_stats_reset_on_loadini      (HUB-02/HST-10) 0.12s
+    FAIL testshub.cpp:352  elapsed < 500
+[FAIL] HUB_10_add_radar_not_blocked_by_stop (HUB-01) 4.17s
+
+TOTAL 2  PASS 0  FAIL 2  (4.3s)

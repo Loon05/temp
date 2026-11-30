@@ -1,0 +1,2 @@
+link=1 name=TestScr state=3 ip=127.0.0.1:8000 sic=2 tracks=0 offsetMs=7 rttMs=1 q=2 late=0 dup=0 gap=0 clockStep=0
+TOTAL tracks=0 links=1 packets=423

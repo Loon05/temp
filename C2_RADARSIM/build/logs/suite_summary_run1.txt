@@ -1,0 +1,24 @@
+START 2026-11-30 16:25:37
+BUILD Debug OK:  0 Warning(s)  0 Error(s)  cl=18 lan; D9030=0
+BUILD Release:  0 Warning(s)  0 Error(s) 
+RUN linktests_debug_1 (exit 1): TOTAL 138  PASS 136  FAIL 2  (69.8s)
+    FAIL testshub.cpp:161  tClear - t0 >= 1000
+[FAIL] INT_02_radar_dies_and_returns      (INT-02) 2.55s
+    FAIL testshistory.cpp:137  h.Counters().gap=0 vs (uint64_t)1=1
+[FAIL] HST_17_gap_scales_with_timescale   (HST-08) 0.00s
+RUN linktests_debug_2 (exit 1): TOTAL 138  PASS 136  FAIL 2  (70.7s)
+    FAIL testshub.cpp:161  tClear - t0 >= 1000
+[FAIL] INT_02_radar_dies_and_returns      (INT-02) 2.55s
+    FAIL testshistory.cpp:137  h.Counters().gap=0 vs (uint64_t)1=1
+[FAIL] HST_17_gap_scales_with_timescale   (HST-08) 0.00s
+RUN asterixtests_debug (exit 0): 
+RUN linktests_release_1 (exit 127): 
+    FAIL TestsBasic.cpp:59  reads > 0
+[FAIL] STO_03_store_threadsafe            (STO-03) 0.06s
+    FAIL TestsHub.cpp:161  tClear - t0 >= 1000
+[FAIL] INT_02_radar_dies_and_returns      (INT-02) 2.62s
+    FAIL TestsHistory.cpp:137  h.Counters().gap=0 vs (uint64_t)1=1
+[FAIL] HST_17_gap_scales_with_timescale   (HST-08) 0.00s
+RUN asterixtests_release (exit 0): 
+ELAPSED 357 s
+ALLDONE

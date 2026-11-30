@@ -1,0 +1,22 @@
+RADAR_UP pid=1565 port8000=OK
+ProbeCenter ip=127.0.0.1 port=8000 expect=4 updMin=8 zeroTimeoutMs=35000
+T+0ms STATE=CONNECTING
+T+0ms TRACKS=0
+T+112ms STATE=STREAMING
+T+112ms STREAMING_MS=112
+T+1098ms RX062=4
+T+1098ms TRACKS=4
+T+1098ms TRACKS_REACHED_MS=1098
+T+6122ms RX062=8
+T+10058ms RX062=12
+T+10058ms TRACKS=0
+T+10058ms DEL_MS=8960
+DIAG state=STREAMING tracks=0 rx062=12 tx=5 reconnects=0
+OFFSET=-0.202 RTT=0.403 Q=TWOWAY LATE=0 DUP=4
+STREAMING_MS=112 PEAK_TRACKS=4 RX062=12 DEL_MS=8960
+PASS
+ALLDONE
+build/check_radarsim_b2.sh: line 77:  1565 Killed                     ./RadarSim.exe
+RADAR_KILL=OK (khong con tien trinh RadarSim.exe)
+RESULT PASS RadarSim B2 ok
+ALLDONE

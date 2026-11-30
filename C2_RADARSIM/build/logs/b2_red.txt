@@ -1,0 +1,13 @@
+RADAR_UP pid=6504 port8000=KHONG_LEN (exe cu nghe 10000 - duong nhien theo giao thuc CAT-251)
+ProbeCenter ip=127.0.0.1 port=8000 expect=4 updMin=8 zeroTimeoutMs=35000
+T+0ms STATE=CONNECTING
+T+0ms TRACKS=0
+DIAG state=CONNECTING tracks=0 rx062=0 tx=1 reconnects=0
+OFFSET=0.000 RTT=0.000 Q=NONE LATE=0 DUP=0
+STREAMING_MS=-1 PEAK_TRACKS=0 RX062=0 DEL_MS=-1
+FAIL STREAMING_TIMEOUT
+ALLDONE
+build/check_radarsim_b2.sh: line 77:  6504 Killed                     ./RadarSim.exe
+RADAR_KILL=OK (khong con tien trinh RadarSim.exe)
+RESULT FAIL ProbeCenter exit=1
+ALLDONE

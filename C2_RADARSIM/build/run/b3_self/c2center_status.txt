@@ -1,0 +1,4 @@
+link=1 name=Radar-A state=1 ip=127.0.0.1:18000 sic=0 tracks=0 offsetMs=0 rttMs=0 q=0 late=0 dup=0 gap=0 clockStep=0
+link=2 name=Radar-B state=1 ip=127.0.0.1:18100 sic=0 tracks=0 offsetMs=0 rttMs=0 q=0 late=0 dup=0 gap=0 clockStep=0
+link=3 name=Radar-C state=1 ip=127.0.0.1:18200 sic=0 tracks=0 offsetMs=0 rttMs=0 q=0 late=0 dup=0 gap=0 clockStep=0
+TOTAL tracks=0 links=3 packets=3

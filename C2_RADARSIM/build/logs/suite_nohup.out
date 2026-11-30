@@ -1,0 +1,10 @@
+START 2026-11-30 16:25:37
+BUILD Debug OK:  0 Warning(s)  0 Error(s)  cl=18 lan; D9030=0
+BUILD Release:  0 Warning(s)  0 Error(s) 
+RUN linktests_debug_1 (exit 1): TOTAL 138  PASS 136  FAIL 2  (69.8s)
+RUN linktests_debug_2 (exit 1): TOTAL 138  PASS 136  FAIL 2  (70.7s)
+RUN asterixtests_debug (exit 0): 
+RUN linktests_release_1 (exit 127): 
+RUN asterixtests_release (exit 0): 
+ELAPSED 357 s
+ALLDONE
